@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TapMap - BJJ Progression Tracker
 
-## Getting Started
+TapMap is a modern web application designed to help Brazilian Jiu-Jitsu practitioners visualize their game, track progress, and structure their training. By mapping techniques as nodes in a graph and analyzing training data, TapMap provides unique insights into your grappling style.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 🧠 Visual Game Mapping
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Interactive Graph**: Map out your techniques (positions, submissions, takedowns, sweeps) and connect them to visualize your flow.
+- **Node Management**: Add, edit, and organize techniques with ease.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 📊 Attribute Mastery & Dashboard
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Radar Chart Analysis**: Visualize your "Grappling DNA" across key attributes:
+  - Wrestling / Takedowns
+  - Guard Game
+  - Top Game / Passing
+  - Submissions
+  - Leg Locks
+- **Lifetime Stats**: Track total training time, session counts, and current streak.
 
-## Learn More
+### 🥋 Train Tab
 
-To learn more about Next.js, take a look at the following resources:
+A consolidated hub for your daily training needs:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **AI Coach**: Generate drills and get technical cues powered by AI.
+- **Journal**: Log your sessions, specifying duration, type (Gi/No-Gi), and main focus area to feed your Attribute Mastery stats.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 🎨 Modern UI/UX
 
-## Deploy on Vercel
+- **Dark Mode**: Fully supported dark mode for late-night review.
+- **Responsive Design**: Works on desktop and mobile.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/) + `clsx`
+- **State Management**: [Zustand](https://github.com/pmndrs/zustand) (with persistence)
+- **Visualization**: [ReactFlow / XYFlow](https://reactflow.dev/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Backend/Auth**: [Supabase](https://supabase.com/) (Integration ready)
+
+## 🏁 Getting Started
+
+1.  **Clone the repository:**
+
+    ```bash
+    git clone https://github.com/kripe00/tapMap.git
+    cd tapMap
+    ```
+
+2.  **Install dependencies:**
+
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
+
+3.  **Run the development server:**
+
+    ```bash
+    npm run dev
+    ```
+
+4.  **Open in Browser:**
+    Navigate to [http://localhost:3000](http://localhost:3000) to see the app.
+
+## 🤝 Contributing
+
+This project is currently defined as a personal portfolio project. Suggestions and feedback are welcome!
+
+## 📄 License
+
+[MIT](LICENSE)

@@ -129,7 +129,7 @@ export default function UserDashboard({ isOpen, onClose }: { isOpen: boolean; on
                         <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">Lifetime Stats</h3>
                         <button 
                             onClick={() => {
-                                setSidebarTab('journal' as any);
+                                setSidebarTab('journal');
                                 setSidebarOpen(true);
                                 onClose();
                             }}

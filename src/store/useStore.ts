@@ -128,8 +128,11 @@ interface FlowState {
   darkMode: boolean;
   toggleDarkMode: () => void;
 
-  sidebarTab: 'edit' | 'learn' | 'drill' | 'library' | 'journal';
-  setSidebarTab: (tab: 'edit' | 'learn' | 'drill' | 'library' | 'journal') => void;
+  sidebarTab: 'edit' | 'learn' | 'train' | 'library';
+  setSidebarTab: (tab: 'edit' | 'learn' | 'train' | 'library') => void;
+
+  trainTabMode: 'generator' | 'journal';
+  setTrainTabMode: (mode: 'generator' | 'journal') => void;
 
   isSidebarOpen: boolean;
   toggleSidebar: () => void;
@@ -459,6 +462,9 @@ export const useStore = create<FlowState>()(
       
       sidebarTab: 'edit',
       setSidebarTab: (tab) => set({ sidebarTab: tab, isSidebarOpen: true }), // Auto-open on tab change
+
+      trainTabMode: 'generator',
+      setTrainTabMode: (mode) => set({ trainTabMode: mode }),
 
       isSidebarOpen: true,
       toggleSidebar: () => set((state) => ({ isSidebarOpen: !state.isSidebarOpen })),

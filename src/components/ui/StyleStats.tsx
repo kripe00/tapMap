@@ -46,25 +46,6 @@ export default function StyleStats({ nodes }: StyleStatsProps) {
   else if (percentages.takedown === maxStat) insight = "Wrestler";
   else if (percentages.action === maxStat) insight = "Scrambler";
 
-  const StatRow = ({ label, pct, color, icon: Icon }: any) => (
-      <div className="space-y-2">
-          <div className="flex justify-between text-sm font-bold">
-              <span className="flex items-center gap-2 text-gray-700 dark:text-gray-300">
-                  <Icon size={16} className={color.text} />
-                  {label}
-              </span>
-              <span>{pct}%</span>
-          </div>
-          <div className="h-3 w-full bg-gray-100 dark:bg-gray-800 rounded-full overflow-hidden">
-              <motion.div 
-                  initial={{ width: 0 }}
-                  animate={{ width: `${pct}%` }}
-                  transition={{ duration: 1, ease: "easeOut" }}
-                  className={`h-full ${color.bg}`}
-              />
-          </div>
-      </div>
-  );
 
   return (
     <div className="space-y-8 p-4">

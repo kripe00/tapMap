@@ -64,7 +64,7 @@ export default function SmartSidebar({ readOnly = false }: SmartSidebarProps) {
   } = useStore();
 
   // Local state for UI
-  const [activeTab, setActiveTab] = useState<'edit' | 'learn' | 'drill' | 'library'>('edit');
+  const [activeTab, setActiveTab] = useState<'edit' | 'learn' | 'drill' | 'library' | 'journal'>('edit');
   const [loadingAi, setLoadingAi] = useState(false);
   const [suggestions, setSuggestions] = useState<any[]>([]);
   const [explanation, setExplanation] = useState<any>(null);
